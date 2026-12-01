@@ -13,11 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://louisdupasquier.com">louisdupasquier.com</a>
-  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/louis-dupasquier">linkedin</a>
   &nbsp;·&nbsp;
-  <a href="mailto:louis.dupasquier-meynard@epfl.ch">email</a>
+  <a href="mailto:louis.dupasquier27@gmail.com">email</a>
 </p>
 
 <picture>
@@ -25,17 +23,18 @@
   <img src="assets/rule-about-light.svg" alt="about" width="100%">
 </picture>
 
-> Mechanical Engineering student at EPFL, Lausanne.<br>Interested in aerospace.
+Mechanical Engineering student at EPFL (Swiss Federal Institute of Technology in Lausanne), currently on a year-long exchange at Universidad Politécnica de Madrid (2026 – 2027). I am interested in aerospace.
 
-Mechanical engineer on the EPFL Rocket Team, working on the rocket's safety subsystems.
-Exchange year at Universidad Politécnica de Madrid, 2026 – 2027.
+In summer 2026, as an engineering intern at Lumartix, I took a retrofit from concept to manufacturing in two months. It enables the company's plasma solar simulators to test aerospace dual-junction photovoltaic cells, and reached a Class AAA rating.
+
+My projects go from mechanical design, calculations and CAD to the code that simulates or analyses a system: a squash ball launcher, a billiards analysis program in C, MATLAB and LabVIEW, and a 3D fire simulator built in 48 hours at the NASA Space Apps Challenge.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/rule-stack-dark.svg">
   <img src="assets/rule-stack-light.svg" alt="stack" width="100%">
 </picture>
 
-<samp>solidworks</samp> &nbsp; <samp>catia</samp> &nbsp; <samp>fusion 360</samp> &nbsp; <samp>altium designer</samp> &nbsp; <samp>zemax opticstudio</samp> &nbsp; <samp>3d printing</samp> &nbsp; <samp>c</samp> &nbsp; <samp>matlab</samp> &nbsp; <samp>labview</samp> &nbsp; <samp>python</samp> &nbsp; <samp>typescript</samp>
+<samp>c</samp> &nbsp; <samp>python</samp> &nbsp; <samp>matlab</samp> &nbsp; <samp>labview</samp> &nbsp; <samp>typescript</samp> &nbsp; <samp>javascript</samp> &nbsp; <samp>html</samp> &nbsp; <samp>css</samp>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/rule-projects-dark.svg">
