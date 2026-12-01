@@ -23,11 +23,9 @@
   <img src="assets/rule-about-light.svg" alt="about" width="100%">
 </picture>
 
-Mechanical Engineering student at EPFL (Swiss Federal Institute of Technology in Lausanne), currently on a year-long exchange at Universidad Politécnica de Madrid (2026 – 2027). I am interested in aerospace.
+Mechanical Engineering student at EPFL (Swiss Federal Institute of Technology in Lausanne).
 
-In summer 2026, as an engineering intern at Lumartix, I took a retrofit from concept to manufacturing in two months. It enables the company's plasma solar simulators to test aerospace dual-junction photovoltaic cells, and reached a Class AAA rating.
-
-My projects go from mechanical design, calculations and CAD to the code that simulates or analyses a system: a squash ball launcher, a billiards analysis program in C, MATLAB and LabVIEW, and a 3D fire simulator built in 48 hours at the NASA Space Apps Challenge.
+I am interested in aerospace, neurotechnology and machine learning. Outside engineering, I enjoy wakeboarding, hiking (I summited Mount Ararat, 5,137 m, and completed the GR52, a 7-day trek in the French Alps) and philosophy.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/rule-stack-dark.svg">
