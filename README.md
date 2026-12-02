@@ -25,8 +25,6 @@
 
 Mechanical Engineering student at EPFL (Swiss Federal Institute of Technology in Lausanne).
 
-I am interested in aerospace, neurotechnology and machine learning. Outside engineering, I enjoy wakeboarding, hiking (I summited Mount Ararat, 5,137 m, and completed the GR52, a 7-day trek in the French Alps) and philosophy.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/rule-stack-dark.svg">
   <img src="assets/rule-stack-light.svg" alt="stack" width="100%">
